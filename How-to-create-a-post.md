@@ -13,7 +13,7 @@ YYYY-MM-DD-title-of-post.markdown
 
 For example,
 ```
-2016-05-18-public-safety-committee-consider-body-cam-policy-may-23
+2016-05-18-public-safety-committee-consider-body-cam-policy-may-23.markdown
 ```
 
 The title you give after the date will end up being in the permalink url. So it's best to keep it short and concise.
