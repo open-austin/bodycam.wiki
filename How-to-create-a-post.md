@@ -16,12 +16,14 @@ For example,
 2016-05-18-public-safety-committee-consider-body-cam-policy-may-23.markdown
 ```
 
-The title you give after the date will end up being in the permalink url. So it's best to keep it short and concise.
+The title you give after the date will end up being in the permalink url. So it's best to keep it short and concise. For example, the post we are creating will live at: 
+
+http://www.atxbodycam.com/posts/2016/05/18/public-safety-committee-consider-body-cam-policy-may-23
 
 ![](http://dsh.re/fcef5)
 
 ### 4. Fill in the body of the file.
-- First, add metadata about the post at the top. This section is called Front Matter in the Jekyll world. It allows you to save variables or metadata about posts. For our purposes, we only need to tell Jekyll what layout are using, the title of the post, and a timestamp. Here is an example of a Front Matter section.
+- First, add metadata about the post at the top. This section is called Front Matter in the Jekyll world. It allows you to save variables or metadata about posts. For our purposes, we only need to tell Jekyll what layout are using, the title of the post, and a timestamp. Here is an example of a Front Matter section. You can use this as a template and copy paste it to the top of all new posts.
 
 ```
 ---
